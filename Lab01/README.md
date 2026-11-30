@@ -14,12 +14,15 @@
 
 | Tệp | Nội dung |
 |---|---|
-| `bai1.py` | Lọc nhóm căn hộ có diện tích lớn hơn 100 m² |
-| `bai2.py`, `bai2.png` | Biểu đồ phân tán giá theo số phòng ngủ |
-| `bai3.py` | Hồi quy giá theo tuổi nhà bằng công thức bình phương tối thiểu |
-| `bai4.py` | Mô hình hai biến: diện tích và số phòng |
-| `bai5.py` | So sánh ba tốc độ học của gradient descent |
-| `bai6.py` | Hàm dự đoán giá kèm cảnh báo ngoại suy |
+| `Machine_learning.ipynb` | Notebook làm trên Colab: phần bài giảng và sáu bài tập |
+| `baitap01/bai1.py` | Lọc nhóm căn hộ có diện tích lớn hơn 100 m² |
+| `baitap01/bai2.py`, `bai2.png` | Biểu đồ phân tán giá theo số phòng ngủ |
+| `baitap01/bai3.py` | Hồi quy giá theo tuổi nhà bằng công thức bình phương tối thiểu |
+| `baitap01/bai4.py` | Mô hình hai biến: diện tích và số phòng |
+| `baitap01/bai5.py` | Gradient descent với tốc độ học 0.001 và 1.02 |
+| `baitap01/bai6.py` | Hàm dự đoán giá kèm cảnh báo ngoại suy |
+| `data/gia_nha.csv` | Dữ liệu phát kèm bài |
+| `Lab01_Hoi_quy_tuyen_tinh.pdf` | Đề bài |
 | `anh_chup/` | Ảnh chụp màn hình kết quả của từng bài |
 
 Dữ liệu dùng chung cho cả sáu bài là `data/gia_nha.csv`, gồm 60 căn hộ và 4 cột,
@@ -30,8 +33,9 @@ Dữ liệu dùng chung cho cả sáu bài là `data/gia_nha.csv`, gồm 60 căn
 Mọi lệnh chạy từ thư mục gốc của bài thực hành, không `cd` vào `baitap01`:
 
 ```
-cd C:\MayHoc\bai01_hoi_quy
+cd Lab01
 python baitap01/bai1.py
+python baitap01/bai5.py 0.5 0.9   # tuỳ chọn: thử thêm tốc độ học khác
 ```
 
 Trong mã, đường dẫn dữ liệu viết là `data/gia_nha.csv`, tính tương đối theo thư
@@ -118,10 +122,11 @@ ra xa thêm. Vì vậy hàm dự đoán cần in cảnh báo khi diện tích n�
 - [x] Đã nhận đề và ghi chủ đề vào README này và README gốc
 - [x] Notebook `Machine_learning.ipynb` có trong thư mục
 - [x] Hoàn thành phần nội dung bài giảng
-- [x] Hoàn thành sáu bài tập trong notebook
-- [ ] Tách mã từng bài ra `bai1.py` … `bai6.py` (mục 1 có liệt kê nhưng chưa có trong repo)
-- [ ] Dữ liệu `data/gia_nha.csv`
-- [ ] Ảnh `bai2.png` và ảnh chụp kết quả trong `anh_chup/`
+- [x] Hoàn thành sáu bài tập (notebook + `baitap01/bai1.py` … `bai6.py`)
+- [x] Mã từng bài chạy được từ thư mục gốc của bài, không lỗi
+- [x] Dữ liệu `data/gia_nha.csv`
+- [x] Ảnh `bai2.png`
+- [ ] Ảnh chụp màn hình kết quả trong `anh_chup/` (thấy cả dòng lệnh và kết quả)
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (mục 4)
 - [x] Cập nhật bảng tiến độ ở README gốc

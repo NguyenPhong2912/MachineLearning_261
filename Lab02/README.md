@@ -16,6 +16,7 @@
 | Tệp | Nội dung |
 |---|---|
 | `Lab02_Hoi_quy_logistic.ipynb` | Notebook: phần bài giảng c1–c6 (kèm hình 1, 3–7) và sáu bài tập |
+| `baitap02/bai1.py` … `baitap02/bai6.py` | Mã nguồn sáu bài tập, có in nhận xét / giải thích |
 | `sigmoid.png` | Đồ thị hàm sigmoid của bài tập 2 |
 | `data/sinh_vien.csv` | Dữ liệu phát kèm bài: 120 sinh viên, 3 cột |
 | `Lab02_Hoi_quy_logistic.pdf` | Đề bài |
@@ -24,6 +25,12 @@
 
 - **Colab:** mở notebook, chạy ô đầu tiên rồi chọn `sinh_vien.csv` để tải lên. Notebook tự đặt tệp vào `data/`.
 - **Máy cá nhân:** mở notebook ngay trong thư mục `Lab02/`, chọn `Restart and run all`.
+- **Bài tập:** chạy từ thư mục `Lab02/`, không `cd` vào `baitap02`:
+
+  ```
+  cd Lab02
+  python baitap02/bai1.py
+  ```
 
 ## 3. Kết quả chính
 
@@ -55,14 +62,14 @@ Mọi con số khớp với bảng 8 trong đề.
 
 ## 4. Nhận xét
 
-Nhận xét chi tiết từng bài nằm ngay dưới ô mã tương ứng trong notebook.
+Nhận xét chi tiết từng bài nằm ngay dưới ô mã tương ứng trong notebook, và được in ra ở cuối mỗi tệp `baitap02/baiN.py`.
 
 ## 5. Checklist tuần 2
 
 - [x] Đã nhận đề và ghi chủ đề vào README này và README gốc
 - [x] Notebook chạy lại từ đầu không lỗi (`Restart and run all`)
 - [x] Hoàn thành phần nội dung bài giảng
-- [x] Hoàn thành toàn bộ bài tập
+- [x] Hoàn thành toàn bộ bài tập (notebook + `baitap02/bai1.py` … `bai6.py`)
 - [x] Dữ liệu đặt trong `data/`
 - [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
