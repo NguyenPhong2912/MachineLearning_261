@@ -18,6 +18,7 @@
 | `Lab03_Naive_Bayes.ipynb` | Notebook: phần bài giảng d1–d5 (kèm hình 1–6) và sáu bài tập, có nhận xét dưới từng bài |
 | `code/d1_bayes_tay.py` … `code/d5_gaussian.py` | Năm tệp mã của buổi thực hành (bảng 1 trong đề) |
 | `baitap03/bai1.py` … `baitap03/bai6.py` | Mã nguồn sáu bài tập |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/tin_nhan.csv` | 300 tin nhắn, 2 cột `noi_dung`, `la_rac` |
 | `data/sinh_vien.csv` | Dùng lại từ bài 2: 120 sinh viên, 3 cột |
 | `Lab03_Naive_Bayes.pdf` | Đề bài |
@@ -90,7 +91,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

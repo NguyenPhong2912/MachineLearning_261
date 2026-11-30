@@ -19,6 +19,7 @@
 | `code/k1_tu_viet.py` … `code/k5_nen_anh.py` | Năm tệp mã của buổi thực hành (bảng 2 trong đề) |
 | `baitap08/bai1.py` … `baitap08/bai6.py` | Mã nguồn sáu bài tập |
 | `anh_goc.png`, `anh_16_mau.png`, `anh_rieng.png`, `anh_rieng_16_mau.png` | Bốn ảnh do bài tập 4 lưu ra |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/khach_hang.csv` | 210 khách hàng, 3 cột `tuoi`, `thu_nhap`, `diem_chi_tieu`, không có nhãn (dựng lại, xem ghi chú bên dưới) |
 | `data/tao_khach_hang.py` | Mã dựng lại `khach_hang.csv` |
 | `data/hai_vang_trang.csv` | Dùng lại từ bài 4: 300 điểm, cột `x1`, `x2`, `nhan` |
@@ -100,7 +101,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

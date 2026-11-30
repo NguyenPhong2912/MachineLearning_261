@@ -19,6 +19,7 @@
 | `code/g1_le_rong_nhat.py` … `code/g5_chu_so.py` | Năm tệp mã của buổi thực hành (bảng 1 trong đề) |
 | `baitap06/bai1.py` … `baitap06/bai6.py` | Mã nguồn sáu bài tập |
 | `anh_doan_sai/` | Bốn ảnh chữ số SVM đoán sai, do bài tập 5 lưu ra |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/sinh_vien.csv` | Dùng lại từ bài 2: cột `gio_on`, `diem_giua_ky`, `qua_mon` |
 | `data/sinh_vien_mo_rong.csv` | Dùng lại từ bài 4: thêm cột `chi_tieu` (nghìn đồng) |
 | `data/hai_vang_trang.csv` | Dùng lại từ bài 4: 300 điểm, cột `x1`, `x2`, `nhan` |
@@ -97,7 +98,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

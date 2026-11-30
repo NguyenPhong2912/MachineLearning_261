@@ -18,6 +18,7 @@
 | `Lab02_Hoi_quy_logistic.ipynb` | Notebook: phần bài giảng c1–c6 (kèm hình 1, 3–7) và sáu bài tập |
 | `baitap02/bai1.py` … `baitap02/bai6.py` | Mã nguồn sáu bài tập, có in nhận xét / giải thích |
 | `sigmoid.png` | Đồ thị hàm sigmoid của bài tập 2 |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/sinh_vien.csv` | Dữ liệu phát kèm bài: 120 sinh viên, 3 cột |
 | `Lab02_Hoi_quy_logistic.pdf` | Đề bài |
 
@@ -71,7 +72,7 @@ Nhận xét chi tiết từng bài nằm ngay dưới ô mã tương ứng trong
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập (notebook + `baitap02/bai1.py` … `bai6.py`)
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

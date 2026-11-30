@@ -13,15 +13,15 @@
 
 | Tuần | Lab | Chủ đề | Notebook | Bài tập (`.py`) | README | Ảnh chụp kết quả |
 |:---:|---|---|:---:|:---:|:---:|:---:|
-| 1 | [Lab01](Lab01/) | Hồi quy tuyến tính | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 2 | [Lab02](Lab02/) | Hồi quy logistic | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 3 | [Lab03](Lab03/) | Naive Bayes | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 4 | [Lab04](Lab04/) | K láng giềng gần nhất (KNN) | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 5 | [Lab05](Lab05/) | Cây quyết định và Rừng ngẫu nhiên | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 6 | [Lab06](Lab06/) | Máy vectơ hỗ trợ (SVM) | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 7 | [Lab07](Lab07/) | Đánh giá mô hình | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 8 | [Lab08](Lab08/) | Phân cụm K-Means | ✅ | ✅ 6/6 | ✅ | ⬜ |
-| 9 | [Lab09](Lab09/) | Mạng nơ-ron nhiều lớp (MLP) | ✅ | ✅ 6/6 | ✅ | ⬜ |
+| 1 | [Lab01](Lab01/) | Hồi quy tuyến tính | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 2 | [Lab02](Lab02/) | Hồi quy logistic | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 3 | [Lab03](Lab03/) | Naive Bayes | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 4 | [Lab04](Lab04/) | K láng giềng gần nhất (KNN) | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 5 | [Lab05](Lab05/) | Cây quyết định và Rừng ngẫu nhiên | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 6 | [Lab06](Lab06/) | Máy vectơ hỗ trợ (SVM) | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 7 | [Lab07](Lab07/) | Đánh giá mô hình | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 8 | [Lab08](Lab08/) | Phân cụm K-Means | ✅ | ✅ 6/6 | ✅ | ✅ |
+| 9 | [Lab09](Lab09/) | Mạng nơ-ron nhiều lớp (MLP) | ✅ | ✅ 6/6 | ✅ | ✅ |
 | 10 | [Lab10](Lab10/) | _(chưa có đề)_ | ⬜ | ⬜ | ⬜ | ⬜ |
 
 Kết quả chính, nhận xét từng bài và checklist chi tiết nằm trong `README.md` của

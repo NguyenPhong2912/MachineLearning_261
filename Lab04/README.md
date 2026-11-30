@@ -18,6 +18,7 @@
 | `Lab04_KNN.ipynb` | Notebook: phần bài giảng e1–e5 (kèm hình 1–7) và sáu bài tập (thêm hình 8), có nhận xét dưới từng bài |
 | `code/e1_khoang_cach.py` … `code/e5_knn_hoi_quy.py` | Năm tệp mã của buổi thực hành (bảng 1 trong đề) |
 | `baitap04/bai1.py` … `baitap04/bai6.py` | Mã nguồn sáu bài tập |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/sinh_vien_mo_rong.csv` | 120 sinh viên, 4 cột `gio_on`, `diem_giua_ky`, `chi_tieu`, `qua_mon` |
 | `data/hai_vang_trang.csv` | 300 điểm, 3 cột `x1`, `x2`, `nhan` |
 | `data/gia_nha.csv` | Dùng lại từ bài 1: 60 căn nhà |
@@ -92,7 +93,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

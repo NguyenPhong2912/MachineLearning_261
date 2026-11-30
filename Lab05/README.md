@@ -19,6 +19,7 @@
 | `code/f1_gini.py` … `code/f7_cay_hoi_quy.py` | Bảy tệp mã của buổi thực hành (bảng 2 trong đề) |
 | `baitap05/bai1.py` … `baitap05/bai6.py` | Mã nguồn sáu bài tập |
 | `cay_nam_la.png`, `cay_sau_2.png` | Hai hình cây do bài tập 1 lưu ra |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/khach_vay.csv` | 600 hồ sơ khách vay, 5 cột `thu_nhap`, `ty_le_no`, `co_viec_on_dinh`, `so_nguoi_phu_thuoc`, `tra_dung_han` |
 | `data/gia_nha.csv` | Dùng lại từ bài 1: 60 căn nhà |
 | `Lab05_CayQuyetDinh_RungNgauNhien.pdf` | Đề bài |
@@ -94,7 +95,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

@@ -19,6 +19,7 @@
 | `code/h1_do_bua.py` … `code/h6_can_bang.py` | Sáu tệp mã của buổi thực hành (bảng 2 trong đề) |
 | `baitap07/bai1.py` … `baitap07/bai6.py` | Mã nguồn sáu bài tập |
 | `roc.png` | Hình đường ROC do bài tập 4 lưu ra |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/sinh_vien_bo_hoc.csv` | 1200 sinh viên, 5 cột `diem_tb`, `so_buoi_vang`, `tin_chi_no`, `gio_lam_them`, `bo_hoc` (119 bạn bỏ học) |
 | `data/tao_du_lieu.py` | Mã dựng lại `sinh_vien_bo_hoc.csv` (xem lưu ý bên dưới) |
 | `data/gia_nha.csv` | Dùng lại từ bài 1: 60 căn nhà (bài tập 6) |
@@ -95,7 +96,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc

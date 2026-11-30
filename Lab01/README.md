@@ -126,7 +126,7 @@ ra xa thêm. Vì vậy hàm dự đoán cần in cảnh báo khi diện tích n�
 - [x] Mã từng bài chạy được từ thư mục gốc của bài, không lỗi
 - [x] Dữ liệu `data/gia_nha.csv`
 - [x] Ảnh `bai2.png`
-- [ ] Ảnh chụp màn hình kết quả trong `anh_chup/` (thấy cả dòng lệnh và kết quả)
+- [x] Ảnh chụp màn hình kết quả trong `anh_chup/` (thấy cả dòng lệnh và kết quả)
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (mục 4)
 - [x] Cập nhật bảng tiến độ ở README gốc

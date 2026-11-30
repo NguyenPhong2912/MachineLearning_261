@@ -19,6 +19,7 @@
 | `code/m1_lan_truyen_tien.py` … `code/m5_chu_so.py` | Năm tệp mã của buổi thực hành (bảng 1 trong đề) |
 | `baitap09/bai1.py` … `baitap09/bai6.py` | Mã nguồn sáu bài tập |
 | `toc_do_hoc.png` | Bốn đường mất mát do bài tập 4 lưu ra |
+| `anh_chup/` | Ảnh chụp terminal kết quả từng bài (`bai1.png` … `bai6.png`) |
 | `data/xor.csv` | 400 điểm XOR mô phỏng, cột `x1`, `x2`, `nhan` |
 | `data/tao_xor.py` | Mã sinh lại `xor.csv` (đề không phát kèm tệp) |
 | `data/hai_vang_trang.csv`, `data/sinh_vien_mo_rong.csv` | Dùng lại từ bài 4 |
@@ -103,7 +104,7 @@ Nhận xét chi tiết từng mục nằm ngay dưới ô mã tương ứng tron
 - [x] Hoàn thành phần nội dung bài giảng
 - [x] Hoàn thành toàn bộ bài tập
 - [x] Dữ liệu đặt trong `data/`
-- [ ] Ảnh chụp kết quả đặt trong `anh_chup/`
+- [x] Ảnh chụp kết quả đặt trong `anh_chup/`
 - [x] Điền kết quả chính (mục 3)
 - [x] Viết nhận xét cho từng bài (trong notebook)
 - [x] Cập nhật bảng tiến độ ở README gốc
